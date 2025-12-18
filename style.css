@@ -251,7 +251,7 @@ body.male-theme {
     background: rgba(255, 255, 255, 0.3) !important;
     backdrop-filter: blur(10px);
     padding: 40px 30px !important;
-    width: 100% !important;
+    width: 88% !important;
     text-align: center;
 }
 
@@ -633,14 +633,6 @@ body.male-theme {
     margin: 0 auto 30px auto;
 }
 
-.steps-display-card {
-    background: rgba(255, 255, 255, 0.3) !important;
-    backdrop-filter: blur(10px);
-    padding: 40px 30px !important;
-    width: 100% !important;
-    text-align: center;
-}
-
 .steps-icon {
     font-size: 60px;
     margin-bottom: 20px;
@@ -651,13 +643,6 @@ body.male-theme {
     0%, 100% { transform: translateX(0) rotate(0deg); }
     25% { transform: translateX(-5px) rotate(-5deg); }
     75% { transform: translateX(5px) rotate(5deg); }
-}
-
-.steps-display-card h2 {
-    font-size: 32px;
-    color: white;
-    margin: 15px 0;
-    font-weight: bold;
 }
 
 /* Adım Progress Bar */
@@ -814,18 +799,11 @@ body.male-theme {
    ADIM TAKİBİ SAYFASI STİLLERİ
    ========================================== */
 
-/* Adım Gösterge Kartı */
-.steps-display-section {
-    width: 100%;
-    max-width: 500px;
-    margin: 0 auto 30px auto;
-}
-
 .steps-display-card {
     background: rgba(255, 255, 255, 0.3) !important;
     backdrop-filter: blur(10px);
     padding: 40px 30px !important;
-    width: 100% !important;
+    width: 88% !important;
     text-align: center;
 }
 
@@ -1063,7 +1041,7 @@ body.male-theme {
     background: rgba(255, 255, 255, 0.3) !important;
     backdrop-filter: blur(10px);
     padding: 40px 30px !important;
-    width: 100% !important;
+    width: 88% !important;
     text-align: center;
 }
 
@@ -1421,7 +1399,7 @@ body.male-theme {
     background: rgba(255, 255, 255, 0.3) !important;
     backdrop-filter: blur(10px);
     padding: 40px 30px !important;
-    width: 100% !important;
+    width: 88% !important;
     text-align: center;
 }
 
@@ -1470,13 +1448,15 @@ body.male-theme {
 .period-input-section {
     max-width: 500px;
     margin: 0 auto 30px auto;
-    padding: 0 10px;
+    padding: 40px 30px ;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
 }
 
 .period-input-card {
     background: rgba(255, 255, 255, 0.25);
     border-radius: 15px;
-    padding: 25px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
     text-align: center;
 }
 
@@ -1487,7 +1467,7 @@ body.male-theme {
 }
 
 .period-date-input {
-    width: 100%;
+    width: 90%;
     padding: 15px;
     border: 2px solid rgba(255, 255, 255, 0.4);
     border-radius: 10px;
