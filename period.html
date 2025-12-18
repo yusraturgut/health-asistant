@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regl Takibi - Dijital Sağlık Asistanı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="female-theme">
+
+    <!-- Sabit Header -->
+    <div class="card welcome-card">
+        <h1>🩸 Regl Takibi</h1>
+        <p>Döngünü takip et, sağlıklı kal</p>
+    </div>
+
+    <!-- Ana İçerik -->
+    <main class="dashboard-container">
+        
+        <!-- Mevcut Döngü Bilgisi -->
+        <section class="period-display-section">
+            <div class="card period-display-card">
+                <div class="period-icon">🌸</div>
+                <h3>Döngü Bilgisi</h3>
+                <div class="period-info" id="periodInfo">
+                    <p class="info-text">Henüz kayıt yok</p>
+                </div>
+                <div class="cycle-progress" id="cycleProgress">
+                    <div class="cycle-day" id="cycleDay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regl Başlangıcını Kaydet -->
+        <section class="period-input-section">
+            <h3 class="section-title">Regl Başlangıcı</h3>
+            <div class="period-input-card">
+                <p class="input-label">Son regl başlangıç tarihini seç:</p>
+                <input type="date" id="periodDate" class="period-date-input">
+                <button class="save-period-btn" onclick="savePeriodDate()">📅 Tarihi Kaydet</button>
+            </div>
+        </section>
+
+        <!-- Döngü Bilgileri -->
+        <section class="cycle-stats-section">
+            <h3 class="section-title">Döngü İstatistikleri</h3>
+            <div class="cycle-stats-grid">
+                <div class="cycle-stat-card">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-value" id="lastPeriodDate">-</div>
+                    <div class="stat-label">Son Regl</div>
+                </div>
+                <div class="cycle-stat-card">
+                    <div class="stat-icon">🔄</div>
+                    <div class="stat-value" id="nextPeriodDate">-</div>
+                    <div class="stat-label">Tahmini Sonraki</div>
+                </div>
+                <div class="cycle-stat-card">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-value" id="daysUntilPeriod">-</div>
+                    <div class="stat-label">Kalan Gün</div>
+                </div>
+                <div class="cycle-stat-card">
+                    <div class="stat-icon">🌙</div>
+                    <div class="stat-value" id="cycleLength">28 gün</div>
+                    <div class="stat-label">Döngü Uzunluğu</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Döngü Ayarları -->
+        <section class="cycle-settings-section">
+            <h3 class="section-title">Döngü Ayarları</h3>
+            <div class="settings-card">
+                <div class="setting-item">
+                    <label for="cycleLengthInput">Ortalama döngü uzunluğu (gün):</label>
+                    <div class="setting-input-group">
+                        <input type="number" id="cycleLengthInput" min="21" max="35" value="28" class="setting-input">
+                        <button class="setting-save-btn" onclick="saveCycleLength()">Kaydet</button>
+                    </div>
+                </div>
+                <div class="cycle-length-buttons">
+                    <button class="quick-cycle-btn" onclick="setQuickCycleLength(25)">25 gün</button>
+                    <button class="quick-cycle-btn" onclick="setQuickCycleLength(28)">28 gün</button>
+                    <button class="quick-cycle-btn" onclick="setQuickCycleLength(30)">30 gün</button>
+                    <button class="quick-cycle-btn" onclick="setQuickCycleLength(32)">32 gün</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Semptom Kaydı -->
+        <section class="symptoms-section">
+            <h3 class="section-title">Bugünkü Semptomlar</h3>
+            <div class="symptoms-card">
+                <div class="symptoms-grid">
+                    <button class="symptom-btn" onclick="toggleSymptom('Kramp', '😣')">
+                        <span class="symptom-emoji">😣</span>
+                        <span>Kramp</span>
+                    </button>
+                    <button class="symptom-btn" onclick="toggleSymptom('Baş ağrısı', '🤕')">
+                        <span class="symptom-emoji">🤕</span>
+                        <span>Baş ağrısı</span>
+                    </button>
+                    <button class="symptom-btn" onclick="toggleSymptom('Yorgunluk', '😴')">
+                        <span class="symptom-emoji">😴</span>
+                        <span>Yorgunluk</span>
+                    </button>
+                    <button class="symptom-btn" onclick="toggleSymptom('Şişkinlik', '🫄')">
+                        <span class="symptom-emoji">🫄</span>
+                        <span>Şişkinlik</span>
+                    </button>
+                    <button class="symptom-btn" onclick="toggleSymptom('Hassasiyet', '💔')">
+                        <span class="symptom-emoji">💔</span>
+                        <span>Hassasiyet</span>
+                    </button>
+                    <button class="symptom-btn" onclick="toggleSymptom('İştah artışı', '🍕')">
+                        <span class="symptom-emoji">🍕</span>
+                        <span>İştah</span>
+                    </button>
+                </div>
+                <div class="active-symptoms" id="activeSymptoms">
+                    <p class="symptoms-label">Seçili semptomlar: <span id="symptomsList">Yok</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Döngü Fazları -->
+        <section class="cycle-phases-section">
+            <h3 class="section-title">Döngü Fazları Rehberi</h3>
+            <div class="phases-grid">
+                <div class="phase-card menstrual">
+                    <div class="phase-icon">🩸</div>
+                    <h4>Menstrüasyon (1-5. gün)</h4>
+                    <p>Regl dönemi. Bol su için, demir içeren yiyecekleri tüket.</p>
+                </div>
+                <div class="phase-card follicular">
+                    <div class="phase-icon">🌱</div>
+                    <h4>Foliküler Faz (6-13. gün)</h4>
+                    <p>Enerji artışı dönemi. Yoğun egzersizler için ideal.</p>
+                </div>
+                <div class="phase-card ovulation">
+                    <div class="phase-icon">🌟</div>
+                    <h4>Ovulasyon (14-16. gün)</h4>
+                    <p>Verimlilik zirvesi. Kendinizi en iyi hissettiğiniz dönem.</p>
+                </div>
+                <div class="phase-card luteal">
+                    <div class="phase-icon">🌙</div>
+                    <h4>Luteal Faz (17-28. gün)</h4>
+                    <p>PMS dönemi. Kendinize özen gösterin, rahat edin.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- İpuçları -->
+        <section class="period-tips">
+            <div class="tip-card">
+                <h4>💡 İpuçları</h4>
+                <ul class="tips-list">
+                    <li>Düzenli takip yapmak, döngünüzü daha iyi anlamanıza yardımcı olur</li>
+                    <li>Regl öncesi ve sırasında bol su için</li>
+                    <li>Hafif egzersizler krampları azaltabilir</li>
+                    <li>Düzensiz döngü fark ederseniz doktorunuza danışın</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Sıfırlama ve Geri Dön -->
+       <section class="actions-section">
+    <button class="reset-btn" onclick="resetWaterDay()">🔄 Günü Sıfırla</button>
+    <button class="back-btn" onclick="goToDashboard()">🏠 Ana Sayfa</button>
+</section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

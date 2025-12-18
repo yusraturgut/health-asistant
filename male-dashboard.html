@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Sağlık Asistanı - Erkek Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hoşgeldin kartı -->
+    <div class="card welcome-card">
+        <h1>Hoşgeldin! 🔵</h1>
+        <p>Sağlık takibini başlat</p>
+    </div>
+
+    <!-- Dashboard container -->
+    <main class="dashboard-container">
+
+        <!-- Motivasyon Kartı -->
+        <section class="motivation-section">
+            <div class="card motivation-card">
+                <h3>🔥 Günün Motivasyonu</h3>
+                <p id="motivationQuotes" class="motivation-text">Yükleniyor...</p>
+                <button class="refresh-btn" onclick="refreshMotivation()">🔄 Yeni Söz</button>
+            </div>
+        </section>
+
+        <!-- Dashboard Kartları (Regl kartı YOK) -->
+        <section class="dashboard-cards">
+            <div class="card">
+                <h3>💧 Su Takibi</h3>
+                <p id="waterSummary">Henüz kayıt yok</p>
+                <a href="water.html">Detaylar</a>
+            </div>
+
+            <div class="card">
+                <h3>🚶 Adım Takibi</h3>
+                <p id="stepsSummary">Henüz kayıt yok</p>
+                <a href="steps.html">Detaylar</a>
+            </div>
+
+            <div class="card">
+                <h3>😊 Ruh Hali</h3>
+                <p id="moodSummary">Henüz kayıt yok</p>
+                <a href="mood.html">Detaylar</a>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

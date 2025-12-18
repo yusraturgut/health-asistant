@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruh Hali Takibi - Dijital Sağlık Asistanı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme">
+    <div class="card welcome-card">
+        <h1>😊 Ruh Hali Takibi</h1>
+        <p>Bugün nasıl hissediyorsun?</p>
+    </div>
+    <main class="dashboard-container">
+        <section class="mood-display-section">
+            <div class="card mood-display-card">
+                <h2>Ruh Halin</h2>
+                <div class="current -mood">
+                    <span class="mood-emoji-large" id="currentMoodEmoji">❓</span>
+                    <p class="mood-text" id="currentMoodText">Henüz seçilmedi</p>
+                    <p class="mood-date" id="currentMoodDate"></p>
+                </div>
+                </div>
+        </section>
+        
+         <section class="mood-selection">
+            <h3 class="section-title">Ruh Halini Seç</h3>
+            <div class="mood-grid">
+                <button class="mood-btn" onclick="saveMood('Harika', '😄')">
+                    <span class="mood-emoji">😄</span>
+                    <span class="mood-label">Harika</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Mutlu', '😊')">
+                    <span class="mood-emoji">😊</span>
+                    <span class="mood-label">Mutlu</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('İyi', '🙂')">
+                    <span class="mood-emoji">🙂</span>
+                    <span class="mood-label">İyi</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Normal', '😐')">
+                    <span class="mood-emoji">😐</span>
+                    <span class="mood-label">Normal</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Yorgun', '😴')">
+                    <span class="mood-emoji">😴</span>
+                    <span class="mood-label">Yorgun</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Üzgün', '😢')">
+                    <span class="mood-emoji">😢</span>
+                    <span class="mood-label">Üzgün</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Stresli', '😰')">
+                    <span class="mood-emoji">😰</span>
+                    <span class="mood-label">Stresli</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Sinirli', '😠')">
+                    <span class="mood-emoji">😠</span>
+                    <span class="mood-label">Sinirli</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Heyecanlı', '🤩')">
+                    <span class="mood-emoji">🤩</span>
+                    <span class="mood-label">Heyecanlı</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Sakin', '😌')">
+                    <span class="mood-emoji">😌</span>
+                    <span class="mood-label">Sakin</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Enerjik', '⚡')">
+                    <span class="mood-emoji">⚡</span>
+                    <span class="mood-label">Enerjik</span>
+                </button>
+                <button class="mood-btn" onclick="saveMood('Huzurlu', '🌸')">
+                    <span class="mood-emoji">🌸</span>
+                    <span class="mood-label">Huzurlu</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Not Ekleme -->
+        <section class="mood-note-section">
+            <h3 class="section-title">Not Ekle (Opsiyonel)</h3>
+            <div class="note-input-area">
+                <textarea id="moodNote" placeholder="Bugün kendini nasıl hissettiğini açıkla..." maxlength="500"></textarea>
+                <div class="note-actions">
+                    <span class="char-count" id="charCount">0/500</span>
+                    <button class="save-note-btn" onclick="saveMoodNote()">💾 Notu Kaydet</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ruh Hali Geçmişi -->
+        <section class="mood-history-section">
+            <h3 class="section-title">Son Kayıtlar</h3>
+            <div class="mood-history" id="moodHistory">
+                <p class="no-history">Henüz kayıt yok</p>
+            </div>
+        </section>
+
+        <!-- İpuçları -->
+        <section class="mood-tips">
+            <div class="tip-card">
+                <h4>💡 İpucu</h4>
+                <p id="moodTip">Ruh halini takip etmek, kendini daha iyi tanımana yardımcı olur. Her gün düzenli kayıt tutmayı dene!</p>
+            </div>
+        </section>
+
+        <!-- Sıfırlama ve Geri Dön -->
+        <section class="actions-section">
+    <button class="reset-btn" onclick="resetWaterDay()">🔄 Günü Sıfırla</button>
+    <button class="back-btn" onclick="goToDashboard()">🏠 Ana Sayfa</button>
+</section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+</body>
+</html>

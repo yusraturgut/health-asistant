@@ -1,0 +1,1889 @@
+/* Genel stil */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f4f8;
+    min-height: 100vh;
+    transition: background-color 7s ease;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 90%;
+    max-width: 400px;
+    margin: 50px auto;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+/* Butonlar */
+button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.male-btn {
+    background: linear-gradient(135deg, #64b5f6, #1e88e5);
+    color: white;
+}
+
+.dashboard-container-male{
+    background: linear-gradient(135deg, #64b5f6, #1e88e5);
+    color: white;
+    min-height: 100vh;
+    padding-top: 160px;
+}
+
+.female-btn {
+    background: linear-gradient(135deg, #f48fb1, #f06292);
+    color: white;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Pembe tema - kadın */
+body.female-theme {
+    background: linear-gradient(135deg, #ffb3c1, #ff69a1);
+    color: white;
+    min-height: 100vh;
+}
+
+body.male-theme {
+    background: linear-gradient(135deg, #64b5f6, #1e88e5);
+    color: white;
+    min-height: 100vh;
+}
+
+/* Dashboard container */
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 10px;
+    padding-top: 50px;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Hoşgeldin kartı - SABİT HEADER */
+.card.male-card {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 25px 20px;
+    background: linear-gradient(135deg, #ffb3c1, #ff69a1);
+    border-radius: 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    text-align: center;
+    z-index: 1000;
+    background: linear-gradient(135deg, #64b5f6, #1e88e5);
+}
+
+.card.welcome-card {
+    position: sticky;
+    top: 20px;
+    margin: 0 auto 20px auto;
+    max-width: 600px;
+    width: calc(100% - 40px);
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.25); /* şeffaf */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 16px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    z-index: 1000;
+}
+
+
+
+/* Kartlar */
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.3);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.card a:hover {
+    background: rgba(255,255,255,0.5);
+}
+
+/* Motivasyon bölümü */
+.motivation-section {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.motivation-card {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px);
+    padding: 30px !important;
+    width: 100% !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.motivation-card h3 {
+    margin: 0 0 15px 0;
+    color: white;
+}
+
+.motivation-text {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 20px auto;
+    min-height: 60px;
+    transition: opacity 0.3s ease;
+    color: white;
+    max-width: 600px;
+}
+
+.refresh-btn {
+    background: rgba(255, 255, 255, 0.4);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 10px auto 0 auto;
+    display: inline-block;
+}
+
+.refresh-btn:hover {
+    background: rgba(255, 255, 255, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ==========================================
+   SU TAKİBİ SAYFASI STİLLERİ
+   ========================================== */
+
+/* Su Gösterge Kartı */
+.water-display-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+.water-display-card {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px);
+    padding: 40px 30px !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+.water-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    animation: waterDrop 2s ease-in-out infinite;
+}
+
+@keyframes waterDrop {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.water-display-card h2 {
+    font-size: 32px;
+    color: white;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px 0 10px 0;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4fc3f7, #29b6f6);
+    border-radius: 15px;
+    transition: width 0.5s ease;
+    width: 0%;
+    box-shadow: 0 2px 10px rgba(79, 195, 247, 0.5);
+}
+
+.progress-text {
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* Bölüm Başlıkları */
+.section-title {
+    color: white;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Su Ekleme Butonları */
+.water-actions {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.water-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 0 10px;
+}
+
+.water-btn {
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.water-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.water-btn .btn-icon {
+    font-size: 32px;
+}
+
+.water-btn .btn-label {
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Özel Miktar */
+.custom-water, .goal-section {
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.custom-input-group, .goal-input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.custom-input, .goal-input {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.custom-input::placeholder, .goal-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.custom-input:focus, .goal-input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.add-custom-btn, .set-goal-btn {
+    padding: 15px 25px;
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.add-custom-btn:hover, .set-goal-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* İstatistikler */
+.stats-section {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.stats-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Aksiyon Butonları */
+.actions-section {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 10px 30px 10px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.reset-btn, .back-btn {
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.reset-btn {
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    color: white;
+}
+
+.reset-btn:hover {
+    background: rgba(255, 100, 100, 0.4);
+    transform: translateY(-2px);
+}
+
+.back-btn {
+    background: rgba(255, 255, 255, 0.35);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+.back-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   RESPONSIVE TASARIM
+   ========================================== */
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding-top: 140px;
+    }
+    
+    .card.welcome-card {
+        padding: 20px 15px;
+    }
+    
+    .card.welcome-card h1 {
+        font-size: 22px;
+    }
+    
+    .card.welcome-card p {
+        font-size: 14px;
+    }
+    
+    .dashboard-cards {
+        gap: 12px;
+    }
+    
+    .card {
+        width: calc(50% - 12px);
+        min-width: 150px;
+    }
+    
+    .motivation-section {
+         max-width: 95%;
+    margin: 0 auto;          /* ortala */
+    margin-top: 10px;        /* welcome card altına yapışmasın */
+    }
+    
+    .motivation-text {
+        font-size: 18px;
+    }
+    
+    .water-buttons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stats-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-container {
+        padding-top: 120px;
+    }
+    
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    button {
+        width: 80%;
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    .card.welcome-card {
+        padding: 15px 10px;
+    }
+    
+    .card.welcome-card h1 {
+        font-size: 20px;
+    }
+    
+    .card.welcome-card p {
+        font-size: 13px;
+    }
+    
+    .dashboard-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+    
+    .motivation-card {
+        padding: 20px !important;
+    }
+    
+    .motivation-text {
+        font-size: 16px;
+        min-height: 50px;
+    }
+    
+    .refresh-btn {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+    
+    .water-display-card {
+        padding: 30px 20px !important;
+    }
+    
+    .water-display-card h2 {
+        font-size: 24px;
+    }
+    
+    .water-icon {
+        font-size: 48px;
+    }
+    
+    .water-buttons {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .custom-input-group, .goal-input-group {
+        flex-direction: column;
+    }
+    
+    .actions-section {
+        flex-direction: column;
+    }
+}
+/* ==========================================
+   ADIM TAKİBİ SAYFASI STİLLERİ
+   ========================================== */
+
+/* Adım Gösterge Kartı */
+.steps-display-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+.steps-display-card {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px);
+    padding: 40px 30px !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+.steps-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    animation: stepBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes stepBounce {
+    0%, 100% { transform: translateX(0) rotate(0deg); }
+    25% { transform: translateX(-5px) rotate(-5deg); }
+    75% { transform: translateX(5px) rotate(5deg); }
+}
+
+.steps-display-card h2 {
+    font-size: 32px;
+    color: white;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Adım Progress Bar */
+.steps-progress {
+    background: linear-gradient(90deg, #66bb6a, #4caf50) !important;
+    box-shadow: 0 2px 10px rgba(102, 187, 106, 0.5) !important;
+}
+
+/* Mesafe ve Kalori Bilgisi */
+.distance-info {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.distance-info p {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+}
+
+.distance-info span {
+    font-weight: bold;
+    color: #ffeb3b;
+}
+
+/* Adım Ekleme Butonları */
+.steps-actions {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.steps-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 0 10px;
+}
+
+.steps-btn {
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.steps-btn:hover {
+    background: rgba(102, 187, 106, 0.4);
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    border-color: rgba(102, 187, 106, 0.6);
+}
+
+.steps-btn .btn-icon {
+    font-size: 36px;
+}
+
+.steps-btn .btn-label {
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Özel Adım Girişi */
+.custom-steps {
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+/* Hedef Önerileri */
+.goal-suggestions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.suggestion-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.suggestion-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Adım Motivasyon Kutusu */
+.steps-motivation {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.motivation-box {
+    background: rgba(255, 255, 255, 0.25);
+    border-left: 4px solid #ffeb3b;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.motivation-box:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateX(5px);
+}
+
+.motivation-emoji {
+    font-size: 36px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.motivation-box p {
+    margin: 0;
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+}
+
+/* ==========================================
+   ADIM TAKİBİ SAYFASI STİLLERİ
+   ========================================== */
+
+/* Adım Gösterge Kartı */
+.steps-display-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+.steps-display-card {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px);
+    padding: 40px 30px !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+.steps-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    animation: stepBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes stepBounce {
+    0%, 100% { transform: translateX(0) rotate(0deg); }
+    25% { transform: translateX(-5px) rotate(-5deg); }
+    75% { transform: translateX(5px) rotate(5deg); }
+}
+
+.steps-display-card h2 {
+    font-size: 32px;
+    color: white;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Adım Progress Bar */
+.steps-progress {
+    background: linear-gradient(90deg, #66bb6a, #4caf50) !important;
+    box-shadow: 0 2px 10px rgba(102, 187, 106, 0.5) !important;
+}
+
+/* Mesafe ve Kalori Bilgisi */
+.distance-info {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.distance-info p {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+}
+
+.distance-info span {
+    font-weight: bold;
+    color: #ffeb3b;
+}
+
+/* Adım Ekleme Butonları */
+.steps-actions {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.steps-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 0 10px;
+}
+
+.steps-btn {
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.steps-btn:hover {
+    background: rgba(102, 187, 106, 0.4);
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    border-color: rgba(102, 187, 106, 0.6);
+}
+
+.steps-btn .btn-icon {
+    font-size: 36px;
+}
+
+.steps-btn .btn-label {
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Özel Adım Girişi */
+.custom-steps {
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+/* Hedef Önerileri */
+.goal-suggestions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.suggestion-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.suggestion-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Adım Motivasyon Kutusu */
+.steps-motivation {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.motivation-box {
+    background: rgba(255, 255, 255, 0.25);
+    border-left: 4px solid #ffeb3b;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.motivation-box:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateX(5px);
+}
+
+.motivation-emoji {
+    font-size: 36px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.motivation-box p {
+    margin: 0;
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+}
+
+/* ==========================================
+   ADIM TAKİBİ RESPONSIVE
+   ========================================== */
+
+@media (max-width: 768px) {
+    .steps-buttons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .distance-info {
+        flex-direction: column;
+    }
+    
+    .distance-info p {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .goal-suggestions {
+        gap: 8px;
+    }
+    
+    .suggestion-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .steps-display-card {
+        padding: 30px 20px !important;
+    }
+    
+    .steps-display-card h2 {
+        font-size: 24px;
+    }
+    
+    .steps-icon {
+        font-size: 48px;
+    }
+    
+    .steps-buttons {
+        grid-template-columns: 1fr;
+    }
+    
+    .motivation-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .motivation-box p {
+        font-size: 16px;
+    }
+}
+/* Ruh Hali Gösterge Kartı */
+.mood-display-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+.mood-display-card {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px);
+    padding: 40px 30px !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+.mood-display-card h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.current-mood {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.mood-emoji-large {
+    font-size: 80px;
+    animation: moodPulse 2s ease-in-out infinite;
+}
+
+@keyframes moodPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.mood-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.mood-date {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 0;
+}
+
+/* Ruh Hali Seçim Grid */
+.mood-selection {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.mood-btn {
+    background: rgba(255, 255, 255, 0.25);
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.mood-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.mood-btn:active {
+    transform: translateY(-2px) scale(1.02);
+}
+
+.mood-emoji {
+    font-size: 48px;
+    transition: transform 0.2s ease;
+}
+
+.mood-btn:hover .mood-emoji {
+    transform: scale(1.2);
+}
+
+.mood-label {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Not Ekleme Bölümü */
+.mood-note-section {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.note-input-area {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#moodNote {
+    width: 95%;
+    min-height: 120px;
+    padding: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#moodNote::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#moodNote:focus {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.note-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.char-count {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+}
+
+.save-note-btn {
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 12px 25px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.save-note-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* Ruh Hali Geçmişi */
+.mood-history-section {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.mood-history {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.no-history {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+}
+
+.history-item {
+    background: rgba(255, 255, 255, 0.25);
+    border-left: 4px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.history-item:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateX(5px);
+}
+
+.history-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.history-emoji {
+    font-size: 32px;
+}
+
+.history-info {
+    flex: 1;
+}
+
+.history-mood {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.history-date {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    margin: 0;
+}
+
+.history-note {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 15px;
+    margin: 10px 0 0 0;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    font-style: italic;
+}
+
+.delete-history-btn {
+    background: rgba(255, 100, 100, 0.3);
+    border: 2px solid rgba(255, 100, 100, 0.5);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.delete-history-btn:hover {
+    background: rgba(255, 100, 100, 0.5);
+    transform: scale(1.05);
+}
+
+/* İpuçları */
+.mood-tips {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.tip-card {
+    background: linear-gradient(135deg, rgba(255, 235, 59, 0.3), rgba(255, 193, 7, 0.3));
+    border-left: 4px solid #ffeb3b;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.tip-card h4 {
+    color: white;
+    font-size: 20px;
+    margin: 0 0 10px 0;
+}
+
+.tip-card p {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 16px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   RUH HALİ TAKİBİ RESPONSIVE
+   ========================================== */
+
+@media (max-width: 768px) {
+    .mood-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .mood-emoji {
+        font-size: 40px;
+    }
+    
+    .mood-label {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mood-display-card {
+        padding: 30px 20px !important;
+    }
+    
+    .mood-emoji-large {
+        font-size: 64px;
+    }
+    
+    .mood-text {
+        font-size: 24px;
+    }
+    
+    .mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .mood-btn {
+        padding: 15px 8px;
+    }
+    
+    .mood-emoji {
+        font-size: 36px;
+    }
+    
+    .mood-label {
+        font-size: 13px;
+    }
+    
+    #moodNote {
+        min-height: 100px;
+        font-size: 14px;
+    }
+    
+    .note-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .save-note-btn {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   REGL TAKİBİ SAYFASI STİLLERİ
+   ========================================== */
+
+/* Regl Gösterge Kartı */
+.period-display-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+.period-display-card {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(10px);
+    padding: 40px 30px !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+.period-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    animation: periodFloat 3s ease-in-out infinite;
+}
+
+@keyframes periodFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.period-display-card h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.period-info {
+    margin: 20px 0;
+}
+
+.info-text {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.cycle-progress {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+.cycle-day {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Regl Tarih Girişi */
+.period-input-section {
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.period-input-card {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+}
+
+.input-label {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.period-date-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+}
+
+.period-date-input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* Tarayıcı tarih seçici için stil */
+.period-date-input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.save-period-btn {
+    width: 100%;
+    padding: 15px 25px;
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.save-period-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* Döngü İstatistikleri */
+.cycle-stats-section {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.cycle-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 15px;
+}
+
+.cycle-stat-card {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.cycle-stat-card:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateY(-5px);
+}
+
+.cycle-stat-card .stat-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.cycle-stat-card .stat-value {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.cycle-stat-card .stat-label {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Döngü Ayarları */
+.cycle-settings-section {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.settings-card {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.setting-item {
+    margin-bottom: 20px;
+}
+
+.setting-item label {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.setting-input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.setting-input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.setting-save-btn {
+    padding: 12px 25px;
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.setting-save-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.cycle-length-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.quick-cycle-btn {
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quick-cycle-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Semptomlar */
+.symptoms-section {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.symptoms-card {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.symptoms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.symptom-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 15px 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.symptom-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.05);
+}
+
+.symptom-btn.active {
+    background: rgba(255, 192, 203, 0.5);
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.symptom-emoji {
+    font-size: 32px;
+}
+
+.active-symptoms {
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+}
+
+.symptoms-label {
+    color: white;
+    font-size: 15px;
+    margin: 0;
+}
+
+#symptomsList {
+    font-weight: bold;
+}
+
+/* Döngü Fazları */
+.cycle-phases-section {
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.phases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.phase-card {
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.phase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.menstrual {
+    background: linear-gradient(135deg, rgba(239, 83, 80, 0.3), rgba(229, 57, 53, 0.3));
+    border: 2px solid rgba(239, 83, 80, 0.5);
+}
+
+.follicular {
+    background: linear-gradient(135deg, rgba(102, 187, 106, 0.3), rgba(76, 175, 80, 0.3));
+    border: 2px solid rgba(102, 187, 106, 0.5);
+}
+
+.ovulation {
+    background: linear-gradient(135deg, rgba(255, 235, 59, 0.3), rgba(255, 193, 7, 0.3));
+    border: 2px solid rgba(255, 235, 59, 0.5);
+}
+
+.luteal {
+    background: linear-gradient(135deg, rgba(156, 39, 176, 0.3), rgba(123, 31, 162, 0.3));
+    border: 2px solid rgba(156, 39, 176, 0.5);
+}
+
+.phase-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.phase-card h4 {
+    color: white;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.phase-card p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* İpuçları */
+.period-tips {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.period-tips .tip-card {
+    background: linear-gradient(135deg, rgba(233, 30, 99, 0.3), rgba(216, 27, 96, 0.3));
+    border-left: 4px solid #e91e63;
+}
+
+.tips-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tips-list li {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 15px;
+    margin: 10px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.tips-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #ffeb3b;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .cycle-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .symptoms-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .phases-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .period-display-card {
+        padding: 30px 20px !important;
+    }
+    
+    .period-icon {
+        font-size: 48px;
+    }
+    
+    .cycle-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .symptoms-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    female-theme
+    .symptom-btn {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+    
+    .symptom-emoji {
+        font-size: 28px;
+    }
+    
+    .setting-input-group {
+        flex-direction: column;
+    }
+    
+    .cycle-length-buttons {
+        flex-direction: column;
+    }
+    
+    .quick-cycle-btn {
+        width: 100%;
+    }
+}
+
+/* Index default (beyaz) */
+body.index-page {
+    background:linear-gradient(100deg, #1e88e5, #ff69a1);
+    color: #333;
+    min-height: 100vh;
+    transition: background 0.4s ease;
+}
+
+/* Hover temaları */
+body.hover-male {
+    background: linear-gradient(135deg, #64b5f6, #1e88e5);
+    color: white;
+}
+
+body.hover-female {
+    background: linear-gradient(135deg, #ffb3c1, #ff69a1);
+    color: white;
+}

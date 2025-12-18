@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adım Takibi - Dijital Sağlık Asistanı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme">
+
+    <div class="card welcome-card">
+        <h1>🚶 Adım Takibi</h1>
+        <p>Günlük adım hedefine ulaş</p>
+    </div>
+
+    <main class="dashboard-container">
+        
+        <section class="steps-display-section">
+            <div class="card steps-display-card">
+                <div class="steps-icon">👟</div>
+                <h2 id="stepsDisplay">0 adım / 10000 adım</h2>
+                <div class="progress-bar">
+                    <div id="stepsProgressFill" class="progress-fill steps-progress"></div>
+                </div>
+                <p class="progress-text" id="stepsProgressText">0% tamamlandı</p>
+                <div class="distance-info">
+                    <p>📏 Yaklaşık mesafe: <span id="distanceText">0 km</span></p>
+                    <p>🔥 Yakılan kalori: <span id="calorieText">0 kcal</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps-actions">
+            <h3 class="section-title">Hızlı Ekle</h3>
+            <div class="steps-buttons">
+                <button class="steps-btn" onclick="addSteps(500)">
+                    <span class="btn-icon">🚶</span>
+                    <span>500</span>
+                    <span class="btn-label">Kısa Yürüyüş</span>
+                </button>
+                <button class="steps-btn" onclick="addSteps(1000)">
+                    <span class="btn-icon">🏃</span>
+                    <span>1000</span>
+                    <span class="btn-label">Orta Yürüyüş</span>
+                </button>
+                <button class="steps-btn" onclick="addSteps(2000)">
+                    <span class="btn-icon">🚴</span>
+                    <span>2000</span>
+                    <span class="btn-label">Uzun Yürüyüş</span>
+                </button>
+                <button class="steps-btn" onclick="addSteps(5000)">
+                    <span class="btn-icon">🏃‍♀️</span>
+                    <span>5000</span>
+                    <span class="btn-label">Spor/Koşu</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="custom-steps">
+            <h3 class="section-title">Özel Adım Sayısı</h3>
+            <div class="custom-input-group">
+                <input type="number" id="customStepsAmount" placeholder="Adım sayısı girin" class="custom-input" min="0" max="50000">
+                <button class="add-custom-btn" onclick="addCustomSteps()">Ekle</button>
+            </div>
+        </section>
+
+        <section class="goal-section">
+            <h3 class="section-title">Günlük Hedef</h3>
+            <div class="goal-input-group">
+                <input type="number" id="stepsGoalAmount" placeholder="Hedef (adım)" class="goal-input" min="1000" max="50000" value="10000">
+                <button class="set-goal-btn" onclick="setStepsGoal()">Hedefi Kaydet</button>
+            </div>
+            <div class="goal-suggestions">
+                <button class="suggestion-btn" onclick="setQuickGoal(5000)">5K</button>
+                <button class="suggestion-btn" onclick="setQuickGoal(8000)">8K</button>
+                <button class="suggestion-btn" onclick="setQuickGoal(10000)">10K</button>
+                <button class="suggestion-btn" onclick="setQuickGoal(15000)">15K</button>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <h3 class="section-title">İstatistikler</h3>
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon">👣</div>
+                    <div class="stat-value" id="todaySteps">0</div>
+                    <div class="stat-label">Bugün Atılan</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-value" id="remainingSteps">10000</div>
+                    <div class="stat-label">Kalan Adım</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-value" id="stepsPercentage">0%</div>
+                    <div class="stat-label">Tamamlanan</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps-motivation">
+            <div class="motivation-box" id="stepsMotivation">
+                <span class="motivation-emoji">💪</span>
+                <p>Harekete geç! Her adım sağlığına bir katkı.</p>
+            </div>
+        </section>
+
+        <section class="actions-section">
+    <button class="reset-btn" onclick="resetStepDay()">🔄 Günü Sıfırla</button>
+    <button class="back-btn" onclick="goToDashboard()">🏠 Ana Sayfa</button>
+</section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
